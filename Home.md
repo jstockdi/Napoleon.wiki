@@ -125,10 +125,3 @@ After the show, the animals get aboard the bus.  Once every one is aboard, Mr Fr
 On the bridge, the animals witness the final showdown where Napoleon kills Mr Frederick by throwing him off the bridge.  As Mr Frederick falls off the bridge, he reaches out and grabs Napoleon by the ankles and they both die.
 
 THE END
-
-
-## Scenes
-
-* [[Scene 1.1: The Meeting|Scene 1.1: The Meeting]]
-* [[Scene 1.2: The Field|Scene 1.2: The Field]]
-* [[Scene 1.3: Throw out Mr. Jones|Scene 1.3: Throw out Mr. Jones]]
