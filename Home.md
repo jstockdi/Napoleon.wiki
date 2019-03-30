@@ -130,4 +130,4 @@ THE END
 ## Scenes
 
 * [[Scene 1.1: The Meeting|Scene 1.1: The Meeting]]
-* [Scene 1.2: The Field](docs/1.2-the-field.md)
+* [[Scene 1.2: The Field|Scene 1.2: The Field]]
