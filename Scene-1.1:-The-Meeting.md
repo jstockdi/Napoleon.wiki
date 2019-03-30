@@ -3,6 +3,8 @@
 
 *Animation Sequence*
 
+In a slow left-to-right pan across the field, the camera slows fades showing the big red barn.
+
 Outside a big red barn, Boxer helps Old Major climb up onto a make-shift podium of wooden boxes and address the animals.
 
 Old Major gathers the animals by walking through the farm calling to each animal with a call to action speaking to the future "Commandments of Animalism"
