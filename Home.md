@@ -129,5 +129,5 @@ THE END
 
 ## Scenes
 
-* [[Scene 1.1: The Meeting|wiki/Scene-1.1:-The-Meeting.md]]
+* [[Scene 1.1: The Meeting|Scene 1.1: The Meeting]]
 * [Scene 1.2: The Field](docs/1.2-the-field.md)
